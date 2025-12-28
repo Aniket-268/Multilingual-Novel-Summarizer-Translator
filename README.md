@@ -1,45 +1,64 @@
-Multilingual Text Translation and Summarization System
+This project analyzes large multilingual text datasets such as novels and literary works to extract meaningful insights and summaries. Using data preprocessing, language detection, and text transformation techniques, the system produces concise summaries and translations across languages.
 
-A web app that allows users to translate text between multiple languages using a local LibreTranslate server and summarize text using Hugging Face's sshleifer/distilbart-cnn-12-6.
+This demonstrates skills in:
+✔ Text preprocessing and cleaning
+✔ Feature extraction from text (word counts, patterns)
+✔ Handling multilingual data
+✔ Data-driven summary and translation outputs
+✔ Generating interpretable metrics for analysis
 
-Features
+What the Project Does
 
-Translate text offline via LibreTranslate
-Summarize long text with DistilBART
-Upload txt files or enter text directly
-Option to translate, summarize, or both
+Loads raw text from novels in different languages
 
-Tech Stack:
+Preprocesses text (tokenization, cleaning, normalization)
 
-Frontend: React + Vite
-Backend: Python, Streamlit, Flask
-Translation: LibreTranslate (local)
-Summarization: sshleifer/distilbart-cnn-12-6
-Libraries: torch, sentencepiece, nltk, PyPDF2, python-docx, rouge-score
+Computes analytics such as:
 
-Setup
-Clone repo & create virtual environment
+Word frequency
 
-git clone <repo-url>
-cd <repo-folder>
-python -m venv .venv
-source .venv/Scripts/activate  # Windows
-pip install -r requirements.txt
+Chapter length distribution
 
+Vocabulary richness
 
-Download summarization model locally
-python predownload_models.py
+Top recurring themes
 
-Run LibreTranslate locally via Docker
-docker run -p 5000:5000 libretranslate/libretranslate
+Generates summary outputs
 
-Run backend & frontend
+Translates summaries across languages
 
-streamlit run app_streamlit.py
-npm install
-npm run dev
+ Key Analytical Outputs
 
-Usage
-Enter text or upload document
-Select Translate / Summarize / Both
-Click Run for output
+The project highlights:
+
+Comparison of text length vs. summary length
+
+Language distribution metrics
+
+Most common words across languages
+
+Compression ratio (how much the text was summarized)
+
+These are quantitative features, not just NLP.
+
+ Tech Stack
+
+Python
+
+Pandas, NumPy
+
+NLTK / SpaCy / Transformers (optional)
+
+JSON / TXT file handling
+
+Visualization (optional charts)
+
+ How to Run
+
+Clone the repo
+
+Place raw text files in data/
+
+Install dependencies
+
+Run python main.py
